@@ -14,8 +14,8 @@ Este programa fue desarrollado en C++ utilizando programación orientada a objet
 
 El programa solicita los siguientes datos:
 - Cantidad de computadoras a registrar inicialmente, que debe ser como mínimo 3.
-- Código de cada computadora (texto, por ejemplo PC-01).
-- Marca de cada computadora (texto, por ejemplo Dell, HP, Lenovo).
+- Código de cada computadora.
+- Marca de cada computadora.
 - Capacidad de memoria RAM en GB de cada equipo, que debe ser mayor que 0.
 - Opción del menú principal (1 a 6) y número del equipo seleccionado para operar.
 
